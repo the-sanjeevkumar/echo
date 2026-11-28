@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Jarvis on the desktop</title>
+<title>Echo on the desktop</title>
 <style>
   /* Bubble and research-card text (the setup guide's body font). */
   @font-face { font-family: "Martian Mono"; src: url("onboarding/fonts/martian-mono.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
   /* Arabic (Readex Pro): the letters of an Arabic reply, which Martian Mono has none of. */
   @font-face {
-    font-family: "Jarvis Arabic";
+    font-family: "Echo Arabic";
     src: url("onboarding/fonts/readex-pro-arabic.woff2") format("woff2");
     font-weight: 160 700;
     font-display: swap;
@@ -16,7 +16,7 @@
     unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2010-2011, U+204F;
   }
   @font-face {
-    font-family: "Jarvis Arabic RTL";
+    font-family: "Echo Arabic RTL";
     src: url("onboarding/fonts/readex-pro-arabic.woff2") format("woff2");
     font-weight: 160 700;
     font-display: swap;
@@ -35,31 +35,31 @@
 </style>
 </head>
 <body>
-<canvas id="stage" aria-label="Jarvis roaming the desktop"></canvas>
-<script src="jarvis/core.js"></script>
-<script src="jarvis/markdown.js"></script>
-<script src="jarvis/sfx.js"></script>
-<script src="jarvis/voice-out.js"></script>
-<script src="jarvis/glass.js"></script>
-<script src="jarvis/minis.js"></script>
-<script src="jarvis/agent-home.js"></script>
-<script src="jarvis/agent.js"></script>
-<script src="jarvis/agent-tools.js"></script>
-<script src="jarvis/agent-cards.js"></script>
-<script src="jarvis/agent-panel.js"></script>
-<script src="jarvis/jarvis.js"></script>
-<script src="jarvis/people.js"></script>
-<script src="jarvis/10-dither.js"></script>
-<script src="jarvis/12-sidekick.js"></script>
-<script>Jarvis.bootDesktop(document.getElementById("stage")); document.fonts.load('500 13px "Martian Mono"'); document.fonts.load('500 13px "Jarvis Arabic"', 'م'); document.fonts.load('500 13px "Jarvis Arabic RTL"', 'م ');</script>
-<script src="jarvis/ink3d.js"></script>
-<script src="jarvis/world.js"></script>
-<script src="jarvis/ink.js"></script>
-<script src="jarvis/sidebar.js"></script>
-<script src="jarvis/pen.js"></script>
+<canvas id="stage" aria-label="Echo roaming the desktop"></canvas>
+<script src="echo/core.js"></script>
+<script src="echo/markdown.js"></script>
+<script src="echo/sfx.js"></script>
+<script src="echo/voice-out.js"></script>
+<script src="echo/glass.js"></script>
+<script src="echo/minis.js"></script>
+<script src="echo/agent-home.js"></script>
+<script src="echo/agent.js"></script>
+<script src="echo/agent-tools.js"></script>
+<script src="echo/agent-cards.js"></script>
+<script src="echo/agent-panel.js"></script>
+<script src="echo/echo.js"></script>
+<script src="echo/people.js"></script>
+<script src="echo/10-dither.js"></script>
+<script src="echo/12-sidekick.js"></script>
+<script>Echo.bootDesktop(document.getElementById("stage")); document.fonts.load('500 13px "Martian Mono"'); document.fonts.load('500 13px "Echo Arabic"', 'م'); document.fonts.load('500 13px "Echo Arabic RTL"', 'م ');</script>
+<script src="echo/ink3d.js"></script>
+<script src="echo/world.js"></script>
+<script src="echo/ink.js"></script>
+<script src="echo/sidebar.js"></script>
+<script src="echo/pen.js"></script>
 <script>document.fonts.load('800 16px "Doto"');</script>
-<script src="jarvis/ask-bar.js"></script>
-<script src="jarvis/notch.js"></script>
-<script src="jarvis/host.js"></script>
+<script src="echo/ask-bar.js"></script>
+<script src="echo/notch.js"></script>
+<script src="echo/host.js"></script>
 </body>
 </html>

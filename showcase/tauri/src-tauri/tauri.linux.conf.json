@@ -1,8 +1,8 @@
 {
   "bundle": {
     "externalBin": [
-      "binaries/jarvis-voice",
-      "binaries/jarvis-node"
+      "binaries/echo-voice",
+      "binaries/echo-node"
     ],
     "linux": {
       "appimage": {
